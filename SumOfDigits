@@ -1,0 +1,32 @@
+import java.util.*;
+//sum of digits class
+class SumOfDigits {
+  
+  int sumOfDigits(int x){
+    int sum=0;
+    while(x!=0)
+    {
+    int temp=x%10;
+    x=x/10;
+    sum+=temp;
+    }
+    return sum;
+  }
+}
+
+public class Main {
+  public static void main (String [] args ){
+    SumOfDigits rk = new SumOfDigits();
+    Scanner scanner = new Scanner(System.in);
+    System.out.println("Enter a Number: ");
+    if(scanner.hasNextInt()){
+    int z = scanner.nextInt();
+    System.out.println("Sum Of Dgits Of Entered Number: "+rk.sumOfDigits(z));
+    }else{
+      System.out.println("Enter a Valid Input!!");
+    }
+
+
+scanner.close();
+  }//main method
+}//main class
