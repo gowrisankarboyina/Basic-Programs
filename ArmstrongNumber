@@ -1,0 +1,31 @@
+import java.util.*;
+import java.math.*;
+public class Main {
+  public static void main(String [] args ){
+    Scanner scanner = new Scanner(System.in);
+    int x;
+    int sum=0;
+    System.out.println("Enter a number to check wheather its a Armstrong or not :");
+    if(!scanner.hasNextInt()){
+    System.out.println("Enter a Valid Input u lilly put");
+    }
+    else{
+       x =scanner.nextInt(); 
+        int rk = x;
+ while(x>0){
+int ld = x%10;
+sum= sum + ld*ld*ld;
+x=x/10;
+    }
+    if(rk==sum){
+      System.out.println("Its an armstrong number");
+    }else{
+      System.out.println("Its not an armstrong number");
+    }
+
+ 
+    }
+
+
+}
+}
